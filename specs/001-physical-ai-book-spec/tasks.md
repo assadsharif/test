@@ -27,33 +27,33 @@
 **Purpose**: Develop the content for the second part of the book.
 
 - [x] T009 [P] Create and write content for `docs/02-digital-twin/01-intro-to-physics-sim.md`.
-- [ ] T010 [P] Create and write content for `docs/02-digital-twin/02-building-virtual-worlds.md`.
-- [ ] T011 [P] Create and write content for `docs/02-digital-twin/03-high-fidelity-sim.md`.
+- [x] T010 [P] Create and write content for `docs/02-digital-twin/02-building-virtual-worlds.md`.
+- [x] T011 [P] Create and write content for `docs/02-digital-twin/03-high-fidelity-sim.md`.
 
 ---
 
 ## Phase 4: Content Development - Part 3 (AI-Robot Brain)
 **Purpose**: Develop the content for the third part of the book.
 
-- [ ] T012 [P] Create and write content for `docs/03-ai-robot-brain/01-synthetic-data-gen.md`.
-- [ ] T013 [P] Create and write content for `docs/03-ai-robot-brain/02-accelerated-perception.md`.
-- [ ] T014 [P] Create and write content for `docs/03-ai-robot-brain/03-autonomous-navigation.md`.
+- [x] T012 [P] Create and write content for `docs/03-ai-robot-brain/01-synthetic-data-gen.md`.
+- [x] T013 [P] Create and write content for `docs/03-ai-robot-brain/02-accelerated-perception.md`.
+- [x] T014 [P] Create and write content for `docs/03-ai-robot-brain/03-autonomous-navigation.md`.
 
 ---
 
 ## Phase 5: Content Development - Part 4 (VLA)
 **Purpose**: Develop the content for the fourth part of the book.
 
-- [ ] T015 [P] Create and write content for `docs/04-vision-language-action/01-voice-commands.md`.
-- [ ] T016 [P] Create and write content for `docs/04-vision-language-action/02-language-to-action.md`.
-- [ ] T017 [P] Create and write content for `docs/04-vision-language-action/03-capstone-project.md`.
+- [x] T015 [P] Create and write content for `docs/04-vision-language-action/01-voice-commands.md`.
+- [x] T016 [P] Create and write content for `docs/04-vision-language-action/02-language-to-action.md`.
+- [x] T017 [P] Create and write content for `docs/04-vision-language-action/03-capstone-project.md`.
 
 ---
 
 ## Phase 6: Polish & Deployment
 **Purpose**: Final review, testing, and deployment of the book.
 
-- [ ] T018 Review all content for clarity, consistency, and correctness.
-- [ ] T019 Check for and fix any broken links.
-- [ ] T020 Run a production build of the Docusaurus site using `npm run build`.
-- [ ] T021 Deploy the book to a static hosting service.
+- [x] T018 Review all content for clarity, consistency, and correctness.
+- [x] T019 Check for and fix any broken links.
+- [x] T020 Run a production build of the Docusaurus site using `npm run build`.
+- [x] T021 Deploy the book to a static hosting service.

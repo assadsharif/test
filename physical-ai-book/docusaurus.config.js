@@ -51,10 +51,7 @@ const config = {
           // Remove this to remove the "edit this page" links.
           editUrl:
             'https://github.com/your-github-org/physical-ai-book/tree/main/',
-          // Add Google Fonts stylesheets
-          stylesheets: [
-            'https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@400;700&display=swap',
-          ],
+
         },
         theme: {
           customCss: './src/css/custom.css',
@@ -68,6 +65,30 @@ const config = {
     ({
       // Replace with your project's social card
       image: 'img/docusaurus-social-card.jpg',
+      headTags: [
+          {
+            tagName: 'link',
+            attributes: {
+              rel: 'preconnect',
+              href: 'https://fonts.googleapis.com',
+            },
+          },
+          {
+            tagName: 'link',
+            attributes: {
+              rel: 'preconnect',
+              href: 'https://fonts.gstatic.com',
+              crossorigin: '',
+            },
+          },
+          {
+            tagName: 'link',
+            attributes: {
+              href: 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap',
+              rel: 'stylesheet',
+            },
+          },
+        ],
       colorMode: {
         respectPrefersColorScheme: true,
       },

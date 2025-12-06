@@ -13,20 +13,32 @@
   --ifm-color-primary-light: #2d82f2;
   --ifm-color-primary-lighter: #3f8ff3;
   --ifm-color-primary-lightest: #64a6f6;
-  --ifm-color-gray-100: #f8f9fa;
-  --ifm-color-gray-200: #e8eaed;
+
+  /* Google-like Grays for backgrounds/borders */
+  --ifm-color-gray-100: #f8f9fa; /* Lighter gray for backgrounds */
+  --ifm-color-gray-200: #e8eaed; /* Slightly lighter gray */
   --ifm-color-gray-300: #dadce0;
   --ifm-color-gray-400: #bdc1c6;
   --ifm-color-gray-500: #9aa0a6;
+
+  /* Google-like Text Colors */
+  --ifm-font-color-base: #202124; /* Dark gray for primary text */
+  --ifm-font-color-secondary: #5f6368; /* Medium gray for secondary text */
+
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 
   /* Fonts */
   --ifm-font-family-base: 'Roboto', sans-serif;
-  --ifm-font-family-headings: 'Roboto Slab', serif;
+  --ifm-font-family-headings: 'Roboto', sans-serif;
+
+  /* Docusaurus specific overrides */
+  --doc-sidebar-width: 240px; /* Reduced width for left sidebar */
+  --doc-sidebar-width-next: 240px; /* Also for next/previous pages */
+  --doc-right-sidebar-width: 200px; /* New variable for right sidebar width */
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+/* Dark mode palette adjustments */
 [data-theme='dark'] {
   --ifm-color-primary: #8ab4f8; /* Google Blue Light */
   --ifm-color-primary-dark: #6e9de8;
@@ -35,42 +47,118 @@
   --ifm-color-primary-light: #9bc5ff;
   --ifm-color-primary-lighter: #a9d0ff;
   --ifm-color-primary-lightest: #c0e0ff;
-  --ifm-color-gray-100: #202124;
-  --ifm-color-gray-200: #303134;
+
+  --ifm-color-gray-100: #202124; /* Darker gray for backgrounds */
+  --ifm-color-gray-200: #303134; /* Slightly darker gray */
   --ifm-color-gray-300: #5f6368;
   --ifm-color-gray-400: #80868b;
   --ifm-color-gray-500: #9aa0a6;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  --ifm-font-color-base: #e8eaed; /* Light gray for primary text in dark mode */
+  --ifm-font-color-secondary: #bdc1c6; /* Lighter gray for secondary text in dark mode */
+}
+
+/* Base HTML font size for rem calculation */
+html {
+  font-size: 16px;
 }
 
 body {
   font-family: var(--ifm-font-family-base);
   line-height: 1.6;
+  color: var(--ifm-font-color-base); /* Apply base font color */
+  background-color: var(--ifm-background-color); /* Ensure consistent background */
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--ifm-font-family-headings);
-  font-weight: 700;
-  line-height: 1.2;
+  font-weight: 500; /* Medium weight for headings, common in Google UI */
+  line-height: 1.3; /* Adjusted line-height for headings */
+  color: var(--ifm-font-color-base); /* Apply base font color to headings */
 }
+
+/* Adjust heading specific sizes */
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.75rem; }
+h4 { font-size: 1.5rem; }
+h5 { font-size: 1.25rem; }
+h6 { font-size: 1rem; }
 
 /* Navbar adjustments for a cleaner look */
 .navbar__title {
-  font-weight: 700;
+  font-weight: 500; /* Consistent heading font weight */
   font-family: var(--ifm-font-family-headings);
 }
 
 .navbar__item {
   font-family: var(--ifm-font-family-base);
+  color: var(--ifm-font-color-base); /* Ensure navbar items use base font color */
 }
 
 /* Adjustments for content readability */
 .main-wrapper {
-  max-width: 900px;
+  max-width: 760px; /* Adjusted for better readability */
   margin: 0 auto;
-  padding: 2rem;
+  padding: 2rem 1.5rem; /* Refined padding */
 }
 
 .theme-doc-markdown h1:first-of-type {
   margin-top: 0;
+}
+
+/* Google-like UI enhancements */
+.navbar {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08); /* Slightly softer shadow */
+  background-color: var(--ifm-background-color); /* Ensure navbar background adapts to theme */
+  border-bottom: 1px solid var(--ifm-color-gray-300); /* Subtle border */
+}
+
+:root {
+  /* Updated gray colors for consistency */
+  --ifm-color-gray-100: #f1f3f4; /* Lighter gray for backgrounds */
+  --ifm-color-gray-200: #e8eaed; /* Slightly lighter gray */
+  --ifm-background-color: #ffffff; /* Explicit white background for light mode */
+}
+
+[data-theme='dark'] {
+  /* Updated gray colors for dark mode consistency */
+  --ifm-color-gray-100: #2a2c30; /* Darker gray for dark mode backgrounds */
+  --ifm-color-gray-200: #3c4043; /* Slightly darker gray for dark mode */
+  --ifm-background-color: #202124; /* Explicit dark background for dark mode */
+}
+
+/* Adjustments for general containers */
+.container {
+  max-width: 960px; /* Google-like content width for containers */
+  padding: 0 1.5rem; /* Ensure horizontal padding */
+}
+
+/* Code block styling */
+pre {
+    background-color: var(--ifm-color-gray-100);
+    border-radius: 8px;
+    padding: 1rem;
+    overflow: auto;
+}
+
+code {
+    background-color: var(--ifm-color-gray-200);
+    border-radius: 4px;
+    padding: 0.2em 0.4em;
+    font-size: 85%;
+}
+
+/* Right sidebar (Table of Contents) adjustments */
+.theme-doc-toc-desktop {
+  width: var(--doc-right-sidebar-width);
+  max-width: var(--doc-right-sidebar-width);
+  flex: 0 0 var(--doc-right-sidebar-width); /* Important for flexbox layouts */
+}
+
+/* Adjust the main content container to accommodate the right sidebar */
+.docMainContainer {
+    padding-left: 2rem;
+    padding-right: calc(2rem + var(--doc-right-sidebar-width)); /* Add padding for right sidebar */
+    max-width: 100%;
 }

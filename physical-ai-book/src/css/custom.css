@@ -6,25 +6,71 @@
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #1a73e8; /* Google Blue */
+  --ifm-color-primary-dark: #1764cb;
+  --ifm-color-primary-darker: #155bb9;
+  --ifm-color-primary-darkest: #124c9c;
+  --ifm-color-primary-light: #2d82f2;
+  --ifm-color-primary-lighter: #3f8ff3;
+  --ifm-color-primary-lightest: #64a6f6;
+  --ifm-color-gray-100: #f8f9fa;
+  --ifm-color-gray-200: #e8eaed;
+  --ifm-color-gray-300: #dadce0;
+  --ifm-color-gray-400: #bdc1c6;
+  --ifm-color-gray-500: #9aa0a6;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* Fonts */
+  --ifm-font-family-base: 'Roboto', sans-serif;
+  --ifm-font-family-headings: 'Roboto Slab', serif;
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
+  --ifm-color-primary: #8ab4f8; /* Google Blue Light */
+  --ifm-color-primary-dark: #6e9de8;
+  --ifm-color-primary-darker: #5c8ed1;
+  --ifm-color-primary-darkest: #4a7bb9;
+  --ifm-color-primary-light: #9bc5ff;
+  --ifm-color-primary-lighter: #a9d0ff;
+  --ifm-color-primary-lightest: #c0e0ff;
+  --ifm-color-gray-100: #202124;
+  --ifm-color-gray-200: #303134;
+  --ifm-color-gray-300: #5f6368;
+  --ifm-color-gray-400: #80868b;
+  --ifm-color-gray-500: #9aa0a6;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+body {
+  font-family: var(--ifm-font-family-base);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--ifm-font-family-headings);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Navbar adjustments for a cleaner look */
+.navbar__title {
+  font-weight: 700;
+  font-family: var(--ifm-font-family-headings);
+}
+
+.navbar__item {
+  font-family: var(--ifm-font-family-base);
+}
+
+/* Adjustments for content readability */
+.main-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.theme-doc-markdown h1:first-of-type {
+  margin-top: 0;
 }

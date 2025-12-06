@@ -51,6 +51,10 @@ const config = {
           // Remove this to remove the "edit this page" links.
           editUrl:
             'https://github.com/your-github-org/physical-ai-book/tree/main/',
+          // Add Google Fonts stylesheets
+          stylesheets: [
+            'https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@400;700&display=swap',
+          ],
         },
         theme: {
           customCss: './src/css/custom.css',
